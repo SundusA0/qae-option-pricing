@@ -242,7 +242,7 @@ expectation `E[max(S_T − K, 0)]`; the Black–Scholes price is that times
 | 59,546 | 0.1493 | nq=5, c=0.10, ε=10⁻³ |
 
 The most expensive configuration in the sweep is absent from this frontier. At
-1,125,171 queries it reaches 0.0405 against its own grid but 0.1725 against the
+1,125,171 queries it reaches 0.0421 estimated RMSE against its own grid but 0.1725 against the
 analytic payoff, because that grid — 4 uncertainty qubits at `n_std = 5` — sits
 0.1317 from the true value. A configuration using nineteen times fewer queries has
 lower end-to-end error.
