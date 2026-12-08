@@ -321,7 +321,7 @@ def main() -> None:
     print()
     print(f"   The most expensive configuration in the sweep "
           f"(nq={deepest['num_qubits']}, eps={deepest['epsilon_target']:g},")
-    print(f"   {deepest['queries']:,.0f} queries) reaches {deepest['bias']:.4f} against its own grid")
+    print(f"   {deepest['queries']:,.0f} queries) reaches {np.hypot(deepest['bias'], deepest['sd']):.4f} RMSE against its own grid")
     print(f"   but {deepest_e2e:.4f} against the analytic payoff, because that grid is itself")
     best_e2e = min(e2e, key=lambda f: f[1])
     ratio = deepest["queries"] / best_e2e[0]
